@@ -34,9 +34,21 @@
               "icon": "lucide-file",
               "title": "Potion Crafting"
             }
+          },
+          {
+            "id": "79bd772e0490dc81",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -196,7 +208,7 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "161ce2b092a78a65",
+  "active": "79bd772e0490dc81",
   "lastOpenFiles": [
     "Curse of Strad/Sonya/Lost Scenes.md",
     "Curse of Strad/Sonya/Backstory - Tidbits.md",
