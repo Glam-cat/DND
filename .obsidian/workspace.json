@@ -55,16 +55,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Curse of Strad/Sonya/Sonya.md",
+                "file": "To do next session.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Sonya"
+              "title": "To do next session"
+            }
+          },
+          {
+            "id": "e7a8d9bf01ba8e97",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Wayfarer 1-2.png"
+              },
+              "icon": "lucide-image",
+              "title": "Wayfarer 1-2"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -224,14 +236,20 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "1cd75b2325fe03fc",
+  "active": "e7a8d9bf01ba8e97",
   "lastOpenFiles": [
+    "Peng 2-3.png",
+    "Peng 2-1.png",
+    "Under Construction/Potion crafting Suggestion.md",
+    "Peng 1-3.png",
+    "Wayfarer 2-3.png",
+    "Wayfarer 1-2.png",
+    "Untitled.md",
     "To do next session.md",
-    "Curse of Strad/General.md",
     "Curse of Strad/Sonya/Sonya.md",
+    "Curse of Strad/General.md",
     "Under Construction/Future plans.md",
     "Under Construction/Possible Lost Scenes.md",
-    "Under Construction/Potion crafting Suggestion.md",
     "Curse of Strad/Sonya/Lost Scenes.md",
     "Curse of Strad/Sonya/Backstory - Tidbits.md",
     "Curse of Strad/Sonya/Backstory.md",
